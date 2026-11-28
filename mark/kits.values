@@ -234,6 +234,7 @@ values:
         - php-kit
         - lisp-scheme-kit
         - ai-kit
+        - forensics-kit
         - python-build-tools-kit
         - meta-repo
 
@@ -397,6 +398,12 @@ values:
             - base.yml
 
         - kit: python-build-tools-kit
+          with_pr: false
+          queue: topix
+          specs:
+            - base.yml
+
+        - kit: forensics-kit
           with_pr: false
           queue: topix
           specs:
