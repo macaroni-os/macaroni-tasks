@@ -96,6 +96,7 @@ packages:
         - sys-apps/gentoo-functions
         - sys-apps/whip-catalog
         - sys-apps/which
+        - locale-gen
 
         - sys-auth/elogind
 
