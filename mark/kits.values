@@ -1593,7 +1593,14 @@ values:
           with_pr: true
           kitfile: security_autogen.yml
           specs:
+            - app-admin.yml
+            - app-crypt.yml
+            - dev-libs.yml
+            - net-libs.yml
             - security.yml
+            - sys-apps.yml
+            - sys-auth.yml
+            - sys-libs.yml
           planned: "@weekly"
 
         - kit: text-kit

@@ -39,7 +39,7 @@ environment:
 - "CONCURRENCY=30"
 - "REPO_BRANCH=mark-unstable"
 - "REPO=https://github.com/macaroni-os/kit-fixups"
-- "MARK_SPECS=security.yml"
+- "MARK_SPECS=app-admin.yml app-crypt.yml dev-libs.yml net-libs.yml security.yml sys-apps.yml sys-auth.yml sys-libs.yml"
 - "MARK_KITFILE=security_autogen.yml"
 image: macaroni/phoenix-builder
 type: lxd
