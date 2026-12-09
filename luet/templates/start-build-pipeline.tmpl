@@ -5,6 +5,7 @@ script:
 - sleep 4
 - >-
   anise repo update &&
+  anise upgrade -y &&
   anise repo enable mottainai-stable &&
   anise i --sync-repos -y yq3-bin mottainai-cli &&
   anise cleanup --purge-repos
