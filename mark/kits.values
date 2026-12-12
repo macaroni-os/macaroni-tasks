@@ -1566,6 +1566,15 @@ values:
           specs:
             - base.yml
 
+        - kit: ruby-kit
+          with_pr: true
+          queue: topix
+          mode: autogen
+          specs:
+            - base.yml
+          kitfile: base_autogen.yml
+          planned: "@weekly"
+
         - kit: science-kit
           with_pr: true
           queue: topix
