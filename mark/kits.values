@@ -1495,6 +1495,7 @@ values:
           mode: autogen
           specs:
             - base.yml
+            - net-im.yml
             - net-misc.yml
           kitfile: base_autogen.yml
           planned: "@daily"
