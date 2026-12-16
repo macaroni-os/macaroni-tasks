@@ -66,7 +66,7 @@ main () {
   repo_branch=$(yq r ${luet_values} -j | jq ".values.repositories[] | select(.name==\"${NAMESPACE}\") | .branch" -r)
   repo_queue=$(yq r ${luet_values} -j | jq ".values.repositories[] | select(.name==\"${NAMESPACE}\") | .mottainai_queue" -r)
 
-  luet-repo-devkit pkgs ${luet_trees_opts} \
+  anise-repo-devkit pkgs ${luet_trees_opts} \
     --backend mottainai  \
     --mottainai-profile ${MOTTAINAI_CLI_PROFILE} \
     --mottainai-namespace ${NAMESPACE} \
