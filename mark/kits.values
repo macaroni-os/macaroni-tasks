@@ -1368,8 +1368,10 @@ values:
           kitfile: base_autogen.yml
           mode: autogen
           specs:
+            - argo-cd.yml
             - base.yml
             - ide.yml
+            - oracle-instantclient.yml
           planned: "@weekly"
 
         - kit: editors-kit
